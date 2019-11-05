@@ -1,4 +1,4 @@
-# IMKit iOS Framework v3.0
+# IMKit Android SDK v3.0
 
 # About IMKit
 IMKit is a live chat platform solution, more detail please visit: https://imkit.io
