@@ -112,3 +112,8 @@ user can customize roomlist / chatroom / roomInfo at imkit module
 ### APIs
 
 * [Create Chatroom](https://github.com/imkit/imkit-android-sdk/wiki/Create-Chatroom)
+* [Join Leave Chatroom](https://github.com/imkit/imkit-android-sdk/wiki/Join-Leave-Chatroom)
+* [Mute Chatroom](https://github.com/imkit/imkit-android-sdk/wiki/Mute-Chatroom)
+* [Notification](https://github.com/imkit/imkit-android-sdk/wiki/Notification)
+* [Profile](https://github.com/imkit/imkit-android-sdk/wiki/Profile)
+* [Update Room](https://github.com/imkit/imkit-android-sdk/wiki/Update-Room)
