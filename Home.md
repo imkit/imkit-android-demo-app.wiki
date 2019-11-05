@@ -108,3 +108,7 @@ user can customize roomlist / chatroom / roomInfo at imkit module
 - chatroom : com.imkit.CustomChatFragment
 - roomInfo : com.imkit.CustomRoomInfoFragment
 ```
+
+### APIs
+
+* [Create Chatroom](https://github.com/imkit/imkit-android-sdk/wiki/Create-Chatroom)
