@@ -119,3 +119,4 @@ user can customize roomlist / chatroom / roomInfo at imkit module
 * [Notification](https://github.com/imkit/imkit-android-sdk/wiki/Notification)
 * [Profile](https://github.com/imkit/imkit-android-sdk/wiki/Profile)
 * [Update Room](https://github.com/imkit/imkit-android-sdk/wiki/Update-Room)
+* [Badge](https://github.com/imkit/imkit-android-sdk/wiki/Badge)
