@@ -61,6 +61,26 @@ dependencies {
 apply plugin: 'com.google.gms.google-services'
 ```
 
+## Manifest
+```xml
+<service
+    android:name="com.imkit.sdk.firebase.IMFirebaseMessagingService">
+    <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+    </intent-filter>
+</service>
+
+<provider
+    android:authorities="com.imkit.app.fileProvider"
+    android:name="androidx.core.content.FileProvider"
+    android:grantUriPermissions="true"
+    android:exported="false">
+    <meta-data
+        android:name="android.support.FILE_PROVIDER_PATHS"
+        android:resource="@xml/file_paths" />
+</provider>
+```
+
 ## Init SDK
 Call `IMKIT.init(getApplicationContext())` at app module for init IMKit SDK
 
