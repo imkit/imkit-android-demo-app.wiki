@@ -71,7 +71,7 @@ apply plugin: 'com.google.gms.google-services'
 </service>
 
 <provider
-    android:authorities="com.imkit.app.fileProvider"
+    android:authorities="{applicationID}.fileProvider"
     android:name="androidx.core.content.FileProvider"
     android:grantUriPermissions="true"
     android:exported="false">
