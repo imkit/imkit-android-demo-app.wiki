@@ -61,7 +61,7 @@ dependencies {
 apply plugin: 'com.google.gms.google-services'
 ```
 
-## Manifest
+## AndroidManifest.xml
 ```xml
 <service
     android:name="com.imkit.sdk.firebase.IMFirebaseMessagingService">
