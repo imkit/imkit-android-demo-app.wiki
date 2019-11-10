@@ -90,9 +90,6 @@ IMKIT.showRoomList(final Activity activity, final FragmentManager fragmentManage
 // Intent to chatRoom
 IMKIT.showChat(Activity activity, String roomId, String title, int requestCode)
 
-// Intent to roomInfo
-IMKIT.showRoomInfo(final Activity activity, final String roomId, final String title, final int requestCode, final IIMKIT.RoomInfo callback)
-
 // Private chat
 IMKIT.createRoomWithUsers(Context context, ArrayList<String> userIds, final IIMKIT.CreateRoom callback)
 
